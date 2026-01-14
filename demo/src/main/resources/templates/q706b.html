@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <title>07.06.b — Cantitate medie usturoi</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<div class="container">
+
+    <div class="page-top">
+        <div>
+            <h1>07.06.b — Cantitate medie usturoi</h1>
+
+        </div>
+        <a class="btn small" th:href="@{/index}">Inapoi la meniu</a>
+    </div>
+
+    <div class="card">
+        <div class="metric">
+            <div class="metric-label">Cantitate medie</div>
+            <div class="metric-value" th:text="${avg}">0</div>
+        </div>
+    </div>
+
+</div>
+</body>
+</html>

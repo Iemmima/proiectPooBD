@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabela reteta</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div class="brand">
+            <h1>Retete culinare</h1>
+            <p>Vizualizare tabel</p>
+        </div>
+        <div class="tag">Tabela: reteta</div>
+    </div>
+
+    <div class="card" style="margin-top: 18px;">
+        <h2>Tabela: reteta</h2>
+
+        <div class="table-wrap">
+            <table class="db-table">
+                <thead>
+                <tr>
+                    <th>reteta_id</th>
+                    <th>nume</th>
+                    <th>descriere</th>
+                    <th>categ_id</th>
+                    <th>vegetariana</th>
+                    <th>timp_preparare</th>
+                    <th>portii</th>
+                    <th>autor</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr th:each="r : ${rows}">
+                    <td th:text="${r[0]}"></td>
+                    <td th:text="${r[1]}"></td>
+                    <td th:text="${r[2]}"></td>
+                    <td th:text="${r[3]}"></td>
+                    <td th:text="${r[4]}"></td>
+                    <td th:text="${r[5]}"></td>
+                    <td th:text="${r[6]}"></td>
+                    <td th:text="${r[7]}"></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div style="margin-top: 14px;">
+            <a class="btn" th:href="@{/index}">Inapoi</a>
+        </div>
+    </div>
+
+    <div class="footer">2026 Colocviu BD+POO • Ometița Iemima</div>
+</div>
+
+</body>
+</html>

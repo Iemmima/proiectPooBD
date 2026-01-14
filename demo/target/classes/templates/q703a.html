@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <title>07.03.a — Rețete vegetariene</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<div class="container">
+
+    <div class="page-top">
+        <div>
+            <h1>07.03.a — Rețete vegetariene</h1>
+            <p class="subtitle">Afiseaza resetele marcate vegetariene.</p>
+        </div>
+        <a class="btn small" th:href="@{/index}">Înapoi la meniu</a>
+    </div>
+
+    <div class="card">
+        <table class="table">
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nume</th>
+                <th>Timp preparare</th>
+                <th>Porții</th>
+                <th>Autor</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr th:each="r : ${retete}">
+                <td th:text="${r.id}"></td>
+                <td th:text="${r.nume}"></td>
+                <td th:text="${r.timpPreparare}"></td>
+                <td th:text="${r.portii}"></td>
+                <td th:text="${r.autor}"></td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+</body>
+</html>

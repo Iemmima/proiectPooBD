@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <title>07.04.b — Perechi ingrediente</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<div class="container">
+
+    <div class="page-top">
+        <div>
+            <h1>07.04.b — Perechi ingrediente</h1>
+            <p class="subtitle">Retete diferite, aceeasi cantitate &amp; um.</p>
+        </div>
+        <a class="btn small" th:href="@{/index}">Inapoi la meniu</a>
+    </div>
+
+    <div class="card">
+        <table class="table">
+            <thead>
+            <tr>
+                <th>ID 1</th>
+                <th>Ingredient 1</th>
+                <th>ID 2</th>
+                <th>Ingredient 2</th>
+                <th>Cantitate</th>
+                <th>UM</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr th:each="p : ${perechi}">
+                <td th:text="${p[0]}"></td>
+                <td th:text="${p[1]}"></td>
+                <td th:text="${p[2]}"></td>
+                <td th:text="${p[3]}"></td>
+                <td th:text="${p[4]}"></td>
+                <td th:text="${p[5]}"></td>
+            </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+</div>
+</body>
+</html>

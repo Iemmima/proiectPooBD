@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <title>07.04.a — Retete cu 500 gr ceapa</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<div class="container">
+
+    <div class="page-top">
+        <div>
+            <h1>07.04.a — Retete cu 500 gr ceapa</h1>
+
+        </div>
+        <a class="btn small" th:href="@{/index}">Inapoi la meniu</a>
+    </div>
+
+    <div class="card">
+        <table class="table">
+            <thead>
+            <tr>
+                <th>Nume</th>
+                <th>Descriere</th>
+                <th>Tip</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr th:each="r : ${rez}">
+                <td th:text="${r.nume}"></td>
+                <td th:text="${r.descriere}"></td>
+                <td th:text="${r.tip}"></td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+</body>
+</html>

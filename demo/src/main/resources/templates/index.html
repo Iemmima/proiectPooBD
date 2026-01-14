@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <title>Meniu interogari</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<div class="container">
+
+    <div class="header">
+        <div class="brand">
+            <h1>Retete culinare</h1>
+            <p>Subiect colocviu 07 • set interogari • </p>
+        </div>
+
+        <div class="tag">Pagina principala</div>
+    </div>
+
+    <div class="grid">
+
+        <!-- CARD 1 -->
+        <div class="card">
+
+
+            <a class="btn" th:href="@{/q703a}">
+                07.03.a — Retete vegetariene
+
+            </a>
+
+            <a class="btn" th:href="@{/q703b}">
+                07.03.b — Ingrediente cu litera „e”
+
+            </a>
+
+            <a class="btn" th:href="@{/q704a}">
+                07.04.a — Retete cu 500 gr ceapa
+
+            </a>
+
+            <a class="btn" th:href="@{/q704b}">
+                07.04.b — Perechi ingrediente
+
+            </a>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card">
+
+
+            <a class="btn accent" th:href="@{/q705a}">
+                07.05.a — Veg. cu timp maxim
+
+            </a>
+
+            <a class="btn accent" th:href="@{/q705b}">
+                07.05.b — Mai mult usturoi decât „Tocanita de pui”
+
+            </a>
+
+            <a class="btn accent" th:href="@{/q706a}">
+                07.06.a — Min/Med/Max timp pe tip
+
+            </a>
+
+            <a class="btn accent" th:href="@{/q706b}">
+                07.06.b — Cantitate medie usturoi (retete cu „toc”)
+
+            </a>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card">
+            <h2>Vizualizare tabele</h2>
+
+            <div class="btn-grid">
+                <a class="btn" th:href="@{/table/categorie}">
+                    Tabela: categorie
+                    <small>Tipuri retete</small>
+                </a>
+
+                <a class="btn" th:href="@{/table/ingredient}">
+                    Tabela: ingredient
+                    <small>Lista ingredientelor</small>
+                </a>
+
+                <a class="btn" th:href="@{/table/reteta}">
+                    Tabela: reteta
+                    <small>Toate retetele</small>
+                </a>
+
+                <a class="btn" th:href="@{/table/set_ingrediente}">
+                    Tabela: set_ingrediente
+                    <small>Legatura reteta – ingredient</small>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        2026 Colocviu BD+POO • Ometița Iemima
+    </div>
+
+</div>
+</body>
+</html>

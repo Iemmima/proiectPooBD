@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabela categorie</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <div class="brand">
+            <h1>Retete culinare</h1>
+            <p>Vizualizare tabel</p>
+        </div>
+        <div class="tag">Tabela: categorie</div>
+    </div>
+
+    <div class="card" style="margin-top: 18px;">
+        <h2>Tabela: categorie</h2>
+
+        <div class="table-wrap">
+            <table class="db-table">
+                <thead>
+                <tr>
+                    <th>categ_id</th>
+                    <th>tip</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr th:each="r : ${rows}">
+                    <td th:text="${r[0]}"></td>
+                    <td th:text="${r[1]}"></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div style="margin-top: 14px;">
+            <a class="btn" th:href="@{/index}">Inapoi</a>
+        </div>
+    </div>
+
+    <div class="footer">2026 Colocviu BD+POO • Ometița Iemima</div>
+</div>
+
+</body>
+</html>

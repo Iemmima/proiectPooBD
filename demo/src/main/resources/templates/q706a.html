@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <title>07.06.a — Min/Med/Max timp pe tip</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<div class="container">
+
+    <div class="page-top">
+        <div>
+            <h1>07.06.a — Timp minim, mediu și maxim</h1>
+
+        </div>
+        <a class="btn small" th:href="@{/index}">Inapoi la meniu</a>
+    </div>
+
+    <div class="card">
+        <table class="table">
+            <thead>
+            <tr>
+                <th>Tip</th>
+                <th>Min</th>
+                <th>Mediu</th>
+                <th>Max</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr th:each="r : ${rows}">
+                <td th:text="${r[0]}"></td>
+                <td th:text="${r[1]}"></td>
+                <td th:text="${r[2]}"></td>
+                <td th:text="${r[3]}"></td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+</body>
+</html>

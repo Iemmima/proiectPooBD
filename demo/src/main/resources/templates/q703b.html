@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ro" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>07.03.b</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<div class="container">
+    <div class="card">
+        <h2>07.03.b — Ingrediente care contin o literă</h2>
+
+        <form th:action="@{/q703b/search}" method="get" style="margin-top:12px;">
+            <label for="litera"><b>Literă:</b></label>
+            <input id="litera" name="litera" type="text" maxlength="2"
+                   th:value="${litera}"
+                   style="margin-left:8px; padding:8px; border-radius:10px; border:1px solid #eadfd6;">
+
+            <button type="submit"
+                    style="margin-left:8px; padding:8px 12px; border-radius:10px; border:1px solid #eadfd6; cursor:pointer;">
+                Caută
+            </button>
+        </form>
+
+        <table class="table" th:if="${rows != null}">
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Ingredient</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr th:each="r : ${rows}">
+                <td th:text="${r[0]}"></td>
+                <td th:text="${r[1]}"></td>
+            </tr>
+            </tbody>
+        </table>
+
+        <a class="back" th:href="@{/index}">Înapoi la meniu</a>
+    </div>
+</div>
+</body>
+</html>
